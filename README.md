@@ -60,10 +60,3 @@ To run tests, run the following command
 
 ```bash
   python manage.py test
-```
-
-## Deploy to Heroku
-
-https://devcenter.heroku.com/articles/getting-started-with-python
-
-https://realpython.com/django-hosting-on-heroku/
